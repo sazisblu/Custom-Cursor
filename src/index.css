@@ -1,0 +1,14 @@
+*
+{
+  cursor: none;
+}
+
+:root {
+background-color: #ff6347;
+font-family: 'Courier New', Courier, monospace;
+display: flex;
+justify-content: start;
+align-items: center;
+color:black;
+
+}

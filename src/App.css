@@ -1,0 +1,30 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  font-size: 50px;
+  /* justify-content: center; */
+  margin-top: 200px;
+}
+
+.Paragraph
+{
+  /* border: black 1px solid; */
+  width: 400px;
+  text-align: left;
+  font-weight: bolder;
+}
+
+.cursor
+{
+  border: black 2px solid;
+  background-color: black;
+  border-radius: 100%;
+  width: 25px;
+  height: 25px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  pointer-events:none ;
+}
